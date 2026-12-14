@@ -1,0 +1,57 @@
+# ==========================================
+# Medii virtuale (Virtual Environments)
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# Python cache și bytecode
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==========================================
+# Unelte de dezvoltare, testare și linting
+# ==========================================
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# Distribuție, packaging și executabile
+# ==========================================
+build/
+dist/
+*.egg-info/
+*.spec
+
+# ==========================================
+# Fișiere generate de joc (salvări, log-uri)
+# ==========================================
+*.log
+saves/
+*.save
+config.local.json
+
+# ==========================================
+# Sisteme de operare (Linux / macOS / Windows)
+# ==========================================
+*~
+.directory
+.Trash-*
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Editoare de cod și IDE-uri
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
