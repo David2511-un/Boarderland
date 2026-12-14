@@ -1,0 +1,4 @@
+arcade>=3.0.0
+pymunk>=6.6.0
+pytest>=8.0.0
+ruff>=0.4.0
